@@ -71,6 +71,6 @@ Company data and published reviews indicate that `QTrobot` is available/used in 
 
 ![Chart 3: Syria Demographics Gap](visualizations/chart3_syria_demographics_gap.png)
 
-![Chart 4: Syria Cost Savings 2033](visualizations/chart4_syria_cost_savings_2033.png)
+![Chart 4:  Syria Specialist Deficit Reduction (1:1 vs 1:4)](visualizations/chart4_syria_specialist_deficit_scaling.png)
 
 ![Chart 5: Regression Residuals](visualizations/chart5_regression_residuals.png)
