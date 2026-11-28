@@ -1,0 +1,4 @@
+condition_id,condition_name,est_cases_syria,children_0_14_share_pct,children_0_14_count,youth_10_20_share_pct,youth_10_20_count,speech_disorder_overlap_pct,mosal_registry_ref_oct2026,coverage_rate_pct,receiving_care_exact,uncovered_gap_pct,uncovered_gap_exact,ada_modality,family_robot_usd,center_robot_usd,monthly_sub_usd,monthly_sessions,ada_session_cost_usd,annual_sam_usd,official_source
+COND01,Autism_Spectrum_Disorder,200000,61.5,123000,38.5,77000,85.0,326620,8.3,16600,91.7,183400,Physical_Ada_Robot,3000,5000,100.00,20,5.00,220080000,Syria_Stats_Commission_2026_and_MoSAL_Oct2026
+COND02,Down_Syndrome,100000,61.5,61500,38.5,38500,80.0,326620,8.3,8300,91.7,91700,Ada_Digital_Twin,0,0,100.00,20,5.00,110040000,Syria_Stats_Commission_2026_and_MoSAL_Oct2026
+COND03,Developmental_Speech_Disorders,300000,61.5,184500,38.5,115500,100.0,326620,10.0,30000,90.0,270000,Ada_Digital_Twin,0,0,100.00,20,5.00,324000000,UNICEF_Syria_2026_and_Sector_Field_Survey
