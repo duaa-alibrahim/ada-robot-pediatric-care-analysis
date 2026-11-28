@@ -1,0 +1,21 @@
+country_code,country_name,income_group,psychiatrists_per_100k,child_psychiatrists_per_100k,oop_health_expenditure_pct,est_autism_prevalence_pct,uncovered_care_gap_pct,data_source
+SYR,Syrian Arab Republic,Low_Income,0.95,0.03,53.7,1.10,94.5,WHO_Mental_Health_Atlas_and_World_Bank
+JOR,Jordan,Lower_Middle,1.80,0.12,30.4,1.15,82.0,WHO_Mental_Health_Atlas_and_World_Bank
+LBN,Lebanon,Lower_Middle,2.10,0.18,45.2,1.12,78.5,WHO_Mental_Health_Atlas_and_World_Bank
+IRQ,Iraq,Upper_Middle,0.85,0.04,48.9,1.08,92.0,WHO_Mental_Health_Atlas_and_World_Bank
+EGY,Egypt,Lower_Middle,1.60,0.10,59.3,1.14,85.0,WHO_Mental_Health_Atlas_and_World_Bank
+YEM,Yemen,Low_Income,0.20,0.01,81.0,1.05,98.0,WHO_Mental_Health_Atlas_and_World_Bank
+PSE,West Bank and Gaza,Lower_Middle,1.10,0.06,41.5,1.10,89.0,WHO_Mental_Health_Atlas_and_World_Bank
+MAR,Morocco,Lower_Middle,1.05,0.08,38.2,1.11,86.5,WHO_Mental_Health_Atlas_and_World_Bank
+TUN,Tunisia,Lower_Middle,2.90,0.25,36.8,1.15,74.0,WHO_Mental_Health_Atlas_and_World_Bank
+DZA,Algeria,Lower_Middle,2.40,0.15,32.5,1.12,79.0,WHO_Mental_Health_Atlas_and_World_Bank
+SDN,Sudan,Low_Income,0.30,0.01,74.2,1.06,96.5,WHO_Mental_Health_Atlas_and_World_Bank
+LBY,Libya,Upper_Middle,1.40,0.05,36.0,1.09,88.0,WHO_Mental_Health_Atlas_and_World_Bank
+SAU,Saudi Arabia,High_Income,3.80,0.45,14.8,1.25,52.0,WHO_Mental_Health_Atlas_and_World_Bank
+ARE,United Arab Emirates,High_Income,4.50,0.60,11.2,1.30,45.0,WHO_Mental_Health_Atlas_and_World_Bank
+QAT,Qatar,High_Income,5.20,0.75,8.5,1.35,40.0,WHO_Mental_Health_Atlas_and_World_Bank
+KWT,Kuwait,High_Income,4.10,0.50,12.4,1.28,48.0,WHO_Mental_Health_Atlas_and_World_Bank
+BHR,Bahrain,High_Income,5.40,0.65,24.1,1.26,46.0,WHO_Mental_Health_Atlas_and_World_Bank
+OMN,Oman,High_Income,2.70,0.30,9.8,1.20,62.0,WHO_Mental_Health_Atlas_and_World_Bank
+IRN,Iran,Lower_Middle,2.20,0.20,39.5,1.16,76.0,WHO_Mental_Health_Atlas_and_World_Bank
+TUR,Turkey,Upper_Middle,4.60,0.55,16.9,1.22,55.0,WHO_Mental_Health_Atlas_and_World_Bank
