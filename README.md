@@ -61,4 +61,6 @@ Company data and published reviews indicate that `QTrobot` is available/used in 
 | Analysis Stage | Segment | Count | Avg Session Cost / Workforce | Key Impact Metric | Executive Takeaway |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1. Global Benchmarks** | Leading Assistive Robots | 4 Systems | `$23.25` (Median `$24.50`) | `+38.6%` Engagement | Exploratory benchmark suggests **`35%–55%` lower cost** & **+18.29 pp engagement** |
-| **1. Global Benchmarks** | Traditional Therapy | 3 Models | `$48.23` (Median `$65.00`) | `+20.3%` Engagement | High dispersion (`SD = $38.07`) between US (`$65–$75`) and Syria (`$4.70` trip) |
+| **1. Global Benchmarks** | Traditional Therapy | 3 Models | `$48.23` (Median `$65.00`) | `+20.3%` Engagement | High dispersion (`SD = $38.07`) between US (`$65–$75`) and Syria (`$4.70` trip)  |
+
+
