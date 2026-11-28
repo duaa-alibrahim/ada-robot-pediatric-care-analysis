@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Project: Ada Robot Pediatric Care Analysis
 -- File: 01_sql_analysis.sql
--- Purpose: Descriptive & Diagnostic Statistics and Multi-Table Joins (PostgreSQL)
+-- Purpose: Descriptive & Diagnostic Statistics and Workforce Capacity Modeling (PostgreSQL)
 -- ============================================================================
 
 -- 1. Compare Global Assistive Robots vs. Traditional Therapy
@@ -28,18 +28,17 @@ FROM mena_care_gap
 GROUP BY income_group
 ORDER BY avg_care_gap_pct DESC;
 
--- 3. Syria 2026 Pediatric & Youth Care Projection Joined with Local Benchmark
+-- 3. Syria 2026 Special-Needs Care Gap & Specialist Capacity Scaling Joined with Local Context
 SELECT 
     s.condition_name,
-    s.est_cases_syria,
-    s.children_0_14_count,
-    s.youth_10_20_count,
-    s.uncovered_gap_exact,
-    s.ada_modality,
-    g.est_session_cost_usd AS syria_trad_session_usd,
-    s.ada_session_cost_usd,
-    ROUND(((g.est_session_cost_usd - s.ada_session_cost_usd) / g.est_session_cost_usd) * 100, 1) AS cost_savings_pct,
-    ROUND(s.annual_sam_usd / 1000000.0, 2) AS annual_sam_million_usd
+    s.all_ages_est_syria,
+    s.target_youth_children_0_20,
+    s.uncovered_gap_count,
+    s.ada_recommended_modality,
+    g.est_session_cost_usd AS local_trip_cost_usd,
+    s.additional_specialists_needed_1on1,
+    s.specialists_needed_with_ada_1to4,
+    ROUND(((s.additional_specialists_needed_1on1 - s.specialists_needed_with_ada_1to4)::NUMERIC / s.additional_specialists_needed_1on1) * 100, 1) AS workforce_deficit_reduction_pct
 FROM syria_care_projection s
 LEFT JOIN global_robots_benchmarks g
     ON s.benchmark_ref_id = g.system_id;
