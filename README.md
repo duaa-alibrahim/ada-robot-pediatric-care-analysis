@@ -1,6 +1,6 @@
 # Closing the Pediatric Rehabilitation Gap in Syria: A Workforce Capacity and Benchmarking Analysis of Adopting "Ada" Support Robots
 
-## 1. Executive Summary & Answer First
+## 1. Executive Summary & Answer First (2026)
 **A small global benchmark of four prominent assistive-robot platforms (`QTrobot`, `Milo`, `NAO`, and `KASPAR`) suggests potentially lower per-session costs (`35%–55%` range) and higher child engagement (`+18.29` percentage points, one-sided $p = 0.0417$) than reported traditional-therapy benchmarks. Applied to Syria's priority rehabilitation demand, adopting a segmented "Ada" robotics model (Physical Robot + Digital Twin) is projected to reduce the immediate specialist workforce deficit by 50.0% to 75.0% (cutting additional specialists needed from 4,380 down to 1,095–2,190).**
 
 > **Methodological Caveat:** *These projections are conditional on real-world validation of Ada’s supervision ratio, session cost, clinical safety, and data-governance model. A 2–3 center pilot is required before any scale-up decision.*
