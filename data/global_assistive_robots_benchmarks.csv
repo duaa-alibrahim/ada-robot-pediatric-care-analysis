@@ -1,0 +1,8 @@
+system_id,system_name,category,origin,hardware_price_usd_2026,est_session_cost_usd,weekly_hours_delivered,therapist_ratio,reported_engagement_gain_pct,official_source
+SYS01,Traditional_Standard_1on1,Traditional,Global_Clinical,0,65.00,4,1.00,15.0,CDC_and_Autism_Speaks_Clinical_Benchmarks
+SYS02,Traditional_Intensive_ABA,Traditional,Global_Clinical,0,75.00,20,1.00,32.0,Journal_of_Autism_Developmental_Disorders
+SYS03,Traditional_Syria_Local,Traditional,Syria_Context,0,18.00,3,1.00,14.0,WHO_EMRO_Mental_Health_Atlas_Syria
+SYS04,QTrobot_LuxAI_RD_V3,Assistive_Robot,Luxembourg,11900,24.00,12,0.25,41.5,LuxAI_Official_2026_and_EU_CORDIS_828649
+SYS05,NAO_V6_Aldebaran,Assistive_Robot,France_Japan,16990,32.00,8,0.30,39.0,RobotLAB_Aldebaran_2026_and_IEEE_Studies
+SYS06,Milo_RoboKind,Assistive_Robot,USA,12000,25.00,10,0.25,38.0,RoboKind_WSJ_Pricing_and_Pilot_Studies
+SYS07,KASPAR_Hertfordshire,Assistive_Robot,UK,2118,12.00,10,0.20,36.0,University_of_Hertfordshire_KASPAR_Lab
